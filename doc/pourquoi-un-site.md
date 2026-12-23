@@ -43,5 +43,7 @@ La proposition est portée par quelqu'un aimant la technologie. La proposition p
 
 ## Propositions et mises en place
 
-1. [Intranet](https://github.com/los-teoporos/intranet) : Abandonné. [Voir le retour d'expérience]()
+1. [Intranet](https://github.com/los-teoporos/intranet) : Abandonné. [Voir le retour d'expérience](https://github.com/los-teoporos/.github/blob/main/doc/intranet/retex.md).
+2. [Site vitrine](https://github.com/los-teoporos/website) : Utilisé.
+3. [API] à documenter
 
