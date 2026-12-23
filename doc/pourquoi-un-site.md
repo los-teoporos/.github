@@ -41,7 +41,7 @@ Aussi, certains membres comme les cheffes musique doivent se bricoler des outils
 
 La proposition est portée par quelqu'un aimant la technologie. La proposition peut souffrir d'un "biais de l'ingénieur".
 
-## Proposition
+## Propositions et mises en place
 
-## Mise en place
+1. [Intranet](https://github.com/los-teoporos/intranet) : Abandonné. [Voir le retour d'expérience]()
 
